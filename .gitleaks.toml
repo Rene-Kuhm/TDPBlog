@@ -1,0 +1,4 @@
+title = "TDPBlog gitleaks config"
+
+[extend]
+useDefault = true
